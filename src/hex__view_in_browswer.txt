@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>HexColor - Sample HTML Document</title>
+</head>
+<body text="black" bgcolor="white" link="blue" alink="red" vlink="blue">
+
+<br>
+<br>
+Examples of your color in use:<br>
+<br>
+
+
+<div style="display:block;background-color:#ff00aa;border-radius:20px;text-align:center;width:50%;margin-left:auto;margin-right:auto;">
+<br>
+Your color #ff00aa as a background color<br>
+<br>
+</div>
+
+<br>
+<br>
+
+<div style="display:block;background-color:#eeeeee;border-radius:20px;text-align:center;width:50%;margin-left:auto;margin-right:auto;">
+<br>
+<span style="color:#ff00aa">Your color #ff00aa as a text color</span><br>
+<br>
+</div>
+
+
+<br>
+<br>
+
+<div style="display:block;background-color:#eeeeee;border-color:#ff00aa;border-size:2px;border-style:solid;border-radius:20px;text-align:center;width:50%;margin-left:auto;margin-right:auto;">
+<br>
+<span style="color:#ff00aa">Your color #ff00aa as a border color</span><br>
+<br>
+</div>
+
+</body>
+</html>
