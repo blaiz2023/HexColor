@@ -17,7 +17,7 @@ Generate hexadecimal (#FF00AA) colors for web pages, with ease and speed
 * Portable - No installation
 
 # Download
-Download <a href="src/hexcolor.exe">clic.exe</a> or from the "<a href="bin/">bin</a>" or "<a href="src/">src</a>" folders above.
+Download <a href="src/hexcolor.exe">hexcolor.exe</a> or from the "<a href="bin/">bin</a>" or "<a href="src/">src</a>" folders above.
 
 # Images
 <img src="images/hexcolor-screenshot.png">
