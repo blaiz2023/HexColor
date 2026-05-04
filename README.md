@@ -1,4 +1,4 @@
-# HexColor v1.0.122 / 04may2026 / MIT License
+# HexColor v1.0.123 / 04may2026 / MIT License
 Generate hexadecimal (#FF00AA) colors for web pages, with ease and speed
 
 <img src="images/hexcolor-screenshot.png">
